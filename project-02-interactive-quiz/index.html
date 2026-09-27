@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Engineering Knowledge Quiz</title>
+  <style>
+    body { font-family: sans-serif; background: #1e1b4b; color: white; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+    .quiz-card { background: #312e81; padding: 30px; border-radius: 12px; width: 450px; box-shadow: 0 10px 25px rgba(0,0,0,0.4); }
+    h2 { font-size: 1.3rem; margin-bottom: 20px; }
+    .btn { display: block; width: 100%; padding: 12px; margin: 10px 0; background: #4338ca; border: none; border-radius: 6px; color: white; cursor: pointer; text-align: left; font-size: 1rem; }
+    .btn:hover { background: #4f46e5; }
+    .feedback { margin-top: 15px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="quiz-card">
+    <span style="font-size:0.85rem; color:#a5b4fc;">Question 1 of 3</span>
+    <h2>Which C++ feature provides automatic memory deallocation through scope exit (RAII)?</h2>
+    <button class="btn" onclick="checkAnswer(false)">A) malloc and free</button>
+    <button class="btn" onclick="checkAnswer(true)">B) std::unique_ptr (Smart Pointers)</button>
+    <button class="btn" onclick="checkAnswer(false)">C) raw pointers</button>
+    <div id="feedback" class="feedback"></div>
+  </div>
+  <script>
+    function checkAnswer(correct) {
+      const fb = document.getElementById('feedback');
+      if (correct) {
+        fb.textContent = "? Correct! Smart pointers automatically manage resource lifetimes via RAII.";
+        fb.style.color = "#4ade80";
+      } else {
+        fb.textContent = "? Incorrect. Remember RAII utilizes deterministic destructors!";
+        fb.style.color = "#f87171";
+      }
+    }
+  </script>
+</body>
+</html>

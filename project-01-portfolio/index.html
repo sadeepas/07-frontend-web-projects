@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Alex Rivera | Software Engineer Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, sans-serif; background: #0b0f19; color: #f8fafc; line-height: 1.6; }
+    nav { display: flex; justify-content: space-between; padding: 20px 40px; background: #111827; border-bottom: 1px solid #1f2937; }
+    .hero { text-align: center; padding: 80px 20px; }
+    .hero h1 { font-size: 3rem; color: #38bdf8; }
+    .hero p { color: #94a3b8; font-size: 1.2rem; max-width: 600px; margin: 15px auto; }
+    .projects { max-width: 1000px; margin: 0 auto 60px; padding: 0 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card { background: #1f2937; border-radius: 8px; padding: 20px; border: 1px solid #374151; }
+    .card h3 { color: #38bdf8; margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div style="font-weight:bold; font-size:1.2rem;">Alex Rivera</div>
+    <div>Software Engineering Portfolio</div>
+  </nav>
+  <section class="hero">
+    <h1>Building Scalable Systems</h1>
+    <p>Specializing in HTML5, CSS3, JavaScript, Python, C++, and C# architecture.</p>
+  </section>
+  <section class="projects">
+    <h2>Featured Engineering Showcases</h2>
+    <div class="grid" style="margin-top:20px;">
+      <div class="card">
+        <h3>Cloud Data Pipeline</h3>
+        <p>Real-time distributed telemetry processor in Python & C++.</p>
+      </div>
+      <div class="card">
+        <h3>Enterprise Microservices</h3>
+        <p>High-throughput Web APIs built with C# .NET Core.</p>
+      </div>
+      <div class="card">
+        <h3>Modern Frontend Architecture</h3>
+        <p>Responsive, accessible user interfaces crafted in HTML5/CSS3/JS.</p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
