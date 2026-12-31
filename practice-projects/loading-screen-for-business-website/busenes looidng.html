@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Website Loader</title>
+  <style>
+    /* --------- Reset --------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      overflow: hidden;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f4f4;
+    }
+
+    /* --------- Loader Styles --------- */
+    .loader {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 1));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      flex-direction: column;
+    }
+
+    .loader-logo {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.1));
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 20px rgba(0, 255, 200, 0.6);
+      animation: pulse 2s infinite ease-in-out;
+    }
+
+    .loader-logo::before {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border: 4px solid transparent;
+      border-top: 4px solid #00ffd5;
+      border-bottom: 4px solid #00ffd5;
+      border-radius: 50%;
+      animation: rotate 2s linear infinite;
+    }
+
+    .loader-logo::after {
+      content: '';
+      position: absolute;
+      width: 80%;
+      height: 80%;
+      border: 3px solid transparent;
+      border-left: 3px solid #ff007a;
+      border-right: 3px solid #ff007a;
+      border-radius: 50%;
+      animation: rotate-reverse 1.5s linear infinite;
+    }
+
+    .loader-text {
+      color: #fff;
+      margin-top: 20px;
+      font-size: 1.3em;
+      letter-spacing: 4px;
+      font-weight: bold;
+      opacity: 0.8;
+      text-transform: uppercase;
+      animation: fadeText 2.5s ease-in-out infinite;
+    }
+
+    /* --------- Animations --------- */
+    @keyframes rotate {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    @keyframes rotate-reverse {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(-360deg); }
+    }
+
+    @keyframes fadeText {
+      0%, 100% { opacity: 0.5; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 20px rgba(0, 255, 200, 0.4); }
+      50% { box-shadow: 0 0 40px rgba(0, 255, 200, 0.8); }
+    }
+
+    /* --------- Main Content --------- */
+    #content {
+      display: none;
+      padding: 40px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3em;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #666;
+      font-size: 1.2em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader">
+    <div class="loader-logo">
+      <!-- You can replace this div with an actual image logo -->
+    </div>
+    <div class="loader-text">Loading Your Experience...</div>
+  </div>
+
+  <!-- Main Content -->
+  <div id="content">
+    <h1>Welcome to Our Business Website</h1>
+    <p>Your journey to innovation starts here.</p>
+  </div>
+
+  <!-- JavaScript for Delayed Loader -->
+  <script>
+    window.addEventListener('load', function () {
+      setTimeout(function () {
+        document.getElementById('loader').style.display = 'none';
+        document.getElementById('content').style.display = 'block';
+        document.body.style.overflow = 'auto'; // Enable scrolling
+      }, 3000); // Delay time in milliseconds (3000 = 3 seconds)
+    });
+  </script>
+
+</body>
+</html>

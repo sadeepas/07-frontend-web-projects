@@ -15,3 +15,11 @@
 
 ## License
 MIT License.
+
+---
+
+## Consolidated Practice Projects
+
+16 smaller HTML/CSS/UI practice projects (404 pages, loading screens, landing pages, galleries, video players, Tailwind UI, etc.) have been consolidated into [`practice-projects/`](practice-projects/).
+
+- Browse the full index: [`PRACTICE_PROJECTS.md`](PRACTICE_PROJECTS.md)
